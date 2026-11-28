@@ -24,7 +24,7 @@ The raw CSVs are not stored in the repo. Download them and place them in a local
 - Translated category names to English, with an `unknown` fallback
 - Exported `items_clean.csv` and `orders_clean.csv`
 
-![Alteryx workflow](Screenshots/workflow.png)
+![Alteryx workflow](Screenshots/alteryx_flow.png)
 
 ## Dashboard (Tableau)
 
